@@ -1,0 +1,5 @@
+{
+    "model": "dataco_decision_tree.joblib",
+    "threshold": 0.5,
+    "selection_metric": "balanced_accuracy"
+}
